@@ -28,7 +28,7 @@ button{font:inherit;color:inherit}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center;padding:26px 0 8px}
 .hero h1{font-size:clamp(36px,7vw,58px)}
 .hero p{font-size:18px;max-width:30em;opacity:.95}
-.status{display:inline-block;background:var(--gold);color:#2a1216;font-weight:800;border-radius:999px;padding:7px 9px;margin-top:6px;white-space:nowrap;font-size:clamp(13px,3.45vw,17px);letter-spacing:-.015em;max-width:100%}
+.status{display:inline-block;background:var(--gold);color:#2a1216;font-weight:800;border-radius:16px;padding:8px 14px;margin-top:6px;font-size:16px;line-height:1.35;text-wrap:balance;max-width:100%}
 .art svg{width:100%;height:auto;display:block}
 .box{animation:bob 2.4s ease-in-out infinite;transform-origin:200px 200px}
 @keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
@@ -40,9 +40,9 @@ button{font:inherit;color:inherit}
   <div class="wrap">
     <div class="top"><span>✶ Servei Postal del Pol Nord</span><span class="stamp">Enviament PN-2212-ELF</span></div>
     <div class="hgrid">
-      <div>
+      <div class="htxt">
         <h1>El teu regal està en camí</h1>
-        <p>Algú amb molt bon gust el va demanar fa setmanes. Però entre elfs, rens i duanes, s'ha liat una mica. Arriba el <b>22 de desembre</b>. Paraula d'elf.</p>
+        <p>Algú amb molt bon gust el va demanar fa setmanes. Però entre elfs, rens i aduanes, s'ha liat una mica. Arriba el <b>22 de desembre</b>. Paraula d'elf.</p>
         <span class="status">Estat: en camí (amb retard, com tot el que val la pena)</span>
       </div>
       <div class="art" aria-hidden="true">
@@ -195,7 +195,7 @@ const steps=[
  ['2 de desembre','Comanda feta','Algú amb molt bon gust ho va triar amb molt d\'amor.','done'],
  ['5 de desembre','Embolicat pels elfs','Amb molt d\'amor i massa cinta adhesiva.','done'],
  ['12 de desembre','Un ren s\'equivoca de camí','Es va desviar cap a Lapònia. S\'està investigant.','done'],
- ['18 de desembre','Retingut a la duana del Pol Nord','Motiu oficial: «és massa bonic». En revisió.','now'],
+ ['18 de desembre','Retingut a l\'aduana del Pol Nord','Motiu oficial: «és massa bonic». En revisió.','now'],
  ['20 de desembre','Dia de l\'amic invisible','El regal no hi és, però el kit d\'emergència sí.','next'],
  ['22 de desembre','Arribada prevista','Lliurament en mà. Preparat per obrir.','next']
 ];
