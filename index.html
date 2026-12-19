@@ -28,7 +28,7 @@ button{font:inherit;color:inherit}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center;padding:26px 0 8px}
 .hero h1{font-size:clamp(36px,7vw,58px)}
 .hero p{font-size:18px;max-width:30em;opacity:.95}
-.status{display:inline-block;background:var(--gold);color:#2a1216;font-weight:800;border-radius:16px;padding:8px 14px;margin-top:6px;font-size:16px;line-height:1.35;text-wrap:balance;max-width:100%}
+.status{display:inline-block;background:var(--gold);color:#2a1216;font-weight:800;border-radius:999px;padding:7px 12px;margin-top:6px;font-size:17px;white-space:nowrap}
 .art svg{width:100%;height:auto;display:block}
 .box{animation:bob 2.4s ease-in-out infinite;transform-origin:200px 200px}
 @keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
@@ -219,6 +219,10 @@ else if(d===1){days.textContent='1 dia';lab.textContent='per a l\'arribada'}
 else{days.textContent='Ja és aquí!';lab.textContent='Hora d\'obrir-lo'}
 const p=Math.max(0,Math.min(100,Math.round((t-start)/(arr-start)*100)));
 document.getElementById('pct').textContent=p+'% del viatge';
+
+const st=document.querySelector('.status');
+function fitStatus(){st.style.fontSize='17px';const max=st.parentElement.clientWidth;let f=17;while(st.offsetWidth>max&&f>8){f-=.25;st.style.fontSize=f+'px'}}
+fitStatus();addEventListener('resize',fitStatus);document.fonts&&document.fonts.ready.then(fitStatus);
 const cb=document.getElementById('cheat'),rv=document.getElementById('reveal'),wn=document.getElementById('warn');
 let armed=false;
 cb.addEventListener('click',()=>{
